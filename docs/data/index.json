@@ -50506,5 +50506,735 @@
         "avg_delay_minutes": 0.0
       }
     }
+  },
+  {
+    "date": "2026-12-06",
+    "collected_at": "2026-12-06T08:42:48.867043Z",
+    "totals": {
+      "flights": 681,
+      "delayed": 393,
+      "cancelled": 0,
+      "on_time": 288,
+      "delay_rate_pct": 57.7,
+      "avg_delay_minutes": 40.5
+    },
+    "delay_categories": {
+      "on_time": 45,
+      "minor": 243,
+      "moderate": 275,
+      "significant": 107,
+      "severe": 11
+    },
+    "by_airport": {
+      "ATL": {
+        "total": 99,
+        "delayed": 51,
+        "total_delay_minutes": 1167,
+        "delay_rate_pct": 51.5,
+        "avg_delay_minutes": 22.9
+      },
+      "ORD": {
+        "total": 100,
+        "delayed": 48,
+        "total_delay_minutes": 2277,
+        "delay_rate_pct": 48.0,
+        "avg_delay_minutes": 47.4
+      },
+      "DFW": {
+        "total": 99,
+        "delayed": 91,
+        "total_delay_minutes": 3727,
+        "delay_rate_pct": 91.9,
+        "avg_delay_minutes": 41.0
+      },
+      "DEN": {
+        "total": 100,
+        "delayed": 97,
+        "total_delay_minutes": 5183,
+        "delay_rate_pct": 97.0,
+        "avg_delay_minutes": 53.4
+      },
+      "LAS": {
+        "total": 99,
+        "delayed": 44,
+        "total_delay_minutes": 1448,
+        "delay_rate_pct": 44.4,
+        "avg_delay_minutes": 32.9
+      },
+      "CMH": {
+        "total": 26,
+        "delayed": 8,
+        "total_delay_minutes": 218,
+        "delay_rate_pct": 30.8,
+        "avg_delay_minutes": 27.2
+      },
+      "DTW": {
+        "total": 100,
+        "delayed": 19,
+        "total_delay_minutes": 734,
+        "delay_rate_pct": 19.0,
+        "avg_delay_minutes": 38.6
+      },
+      "LGA": {
+        "total": 12,
+        "delayed": 5,
+        "total_delay_minutes": 143,
+        "delay_rate_pct": 41.7,
+        "avg_delay_minutes": 28.6
+      },
+      "TPA": {
+        "total": 46,
+        "delayed": 30,
+        "total_delay_minutes": 1001,
+        "delay_rate_pct": 65.2,
+        "avg_delay_minutes": 33.4
+      }
+    },
+    "by_airline": {
+      "Air Transport International": {
+        "total": 3,
+        "delayed": 3,
+        "total_delay_minutes": 98,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 32.7
+      },
+      "Korean Air": {
+        "total": 21,
+        "delayed": 8,
+        "total_delay_minutes": 206,
+        "delay_rate_pct": 38.1,
+        "avg_delay_minutes": 25.8
+      },
+      "Saudia": {
+        "total": 8,
+        "delayed": 5,
+        "total_delay_minutes": 103,
+        "delay_rate_pct": 62.5,
+        "avg_delay_minutes": 20.6
+      },
+      "SAS": {
+        "total": 9,
+        "delayed": 3,
+        "total_delay_minutes": 61,
+        "delay_rate_pct": 33.3,
+        "avg_delay_minutes": 20.3
+      },
+      "KLM": {
+        "total": 41,
+        "delayed": 15,
+        "total_delay_minutes": 390,
+        "delay_rate_pct": 36.6,
+        "avg_delay_minutes": 26.0
+      },
+      "Air France": {
+        "total": 36,
+        "delayed": 13,
+        "total_delay_minutes": 422,
+        "delay_rate_pct": 36.1,
+        "avg_delay_minutes": 32.5
+      },
+      "Virgin Atlantic": {
+        "total": 43,
+        "delayed": 18,
+        "total_delay_minutes": 485,
+        "delay_rate_pct": 41.9,
+        "avg_delay_minutes": 26.9
+      },
+      "American Airlines": {
+        "total": 20,
+        "delayed": 16,
+        "total_delay_minutes": 483,
+        "delay_rate_pct": 80.0,
+        "avg_delay_minutes": 30.2
+      },
+      "Iberia": {
+        "total": 17,
+        "delayed": 14,
+        "total_delay_minutes": 474,
+        "delay_rate_pct": 82.4,
+        "avg_delay_minutes": 33.9
+      },
+      "Aer Lingus": {
+        "total": 12,
+        "delayed": 8,
+        "total_delay_minutes": 349,
+        "delay_rate_pct": 66.7,
+        "avg_delay_minutes": 43.6
+      },
+      "Finnair": {
+        "total": 11,
+        "delayed": 8,
+        "total_delay_minutes": 208,
+        "delay_rate_pct": 72.7,
+        "avg_delay_minutes": 26.0
+      },
+      "DHL Air": {
+        "total": 2,
+        "delayed": 1,
+        "total_delay_minutes": 25,
+        "delay_rate_pct": 50.0,
+        "avg_delay_minutes": 25.0
+      },
+      "LATAM Airlines": {
+        "total": 18,
+        "delayed": 8,
+        "total_delay_minutes": 224,
+        "delay_rate_pct": 44.4,
+        "avg_delay_minutes": 28.0
+      },
+      "Aerolineas Argentinas": {
+        "total": 1,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      },
+      "Delta Air Lines": {
+        "total": 34,
+        "delayed": 15,
+        "total_delay_minutes": 512,
+        "delay_rate_pct": 44.1,
+        "avg_delay_minutes": 34.1
+      },
+      "Aeromexico": {
+        "total": 21,
+        "delayed": 6,
+        "total_delay_minutes": 226,
+        "delay_rate_pct": 28.6,
+        "avg_delay_minutes": 37.7
+      },
+      "WestJet": {
+        "total": 21,
+        "delayed": 5,
+        "total_delay_minutes": 135,
+        "delay_rate_pct": 23.8,
+        "avg_delay_minutes": 27.0
+      },
+      "Sky Lease Cargo": {
+        "total": 1,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      },
+      "Cargolux": {
+        "total": 2,
+        "delayed": 1,
+        "total_delay_minutes": 24,
+        "delay_rate_pct": 50.0,
+        "avg_delay_minutes": 24.0
+      },
+      "Frontier": {
+        "total": 19,
+        "delayed": 11,
+        "total_delay_minutes": 617,
+        "delay_rate_pct": 57.9,
+        "avg_delay_minutes": 56.1
+      },
+      "Air China": {
+        "total": 2,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      },
+      "Volaris": {
+        "total": 19,
+        "delayed": 10,
+        "total_delay_minutes": 407,
+        "delay_rate_pct": 52.6,
+        "avg_delay_minutes": 40.7
+      },
+      "Atlas Air": {
+        "total": 2,
+        "delayed": 1,
+        "total_delay_minutes": 102,
+        "delay_rate_pct": 50.0,
+        "avg_delay_minutes": 102.0
+      },
+      "China Southern Airlines": {
+        "total": 2,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      },
+      "Suparna Airlines": {
+        "total": 1,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      },
+      "Nippon Cargo Airlines": {
+        "total": 2,
+        "delayed": 1,
+        "total_delay_minutes": 17,
+        "delay_rate_pct": 50.0,
+        "avg_delay_minutes": 17.0
+      },
+      "Viva": {
+        "total": 2,
+        "delayed": 1,
+        "total_delay_minutes": 23,
+        "delay_rate_pct": 50.0,
+        "avg_delay_minutes": 23.0
+      },
+      "KlasJet": {
+        "total": 2,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      },
+      "China Cargo Airlines": {
+        "total": 2,
+        "delayed": 1,
+        "total_delay_minutes": 157,
+        "delay_rate_pct": 50.0,
+        "avg_delay_minutes": 157.0
+      },
+      "Emirates": {
+        "total": 2,
+        "delayed": 2,
+        "total_delay_minutes": 48,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 24.0
+      },
+      "Qatar Airways": {
+        "total": 17,
+        "delayed": 16,
+        "total_delay_minutes": 960,
+        "delay_rate_pct": 94.1,
+        "avg_delay_minutes": 60.0
+      },
+      "Thai Airways": {
+        "total": 3,
+        "delayed": 2,
+        "total_delay_minutes": 83,
+        "delay_rate_pct": 66.7,
+        "avg_delay_minutes": 41.5
+      },
+      "Copa Airlines": {
+        "total": 18,
+        "delayed": 16,
+        "total_delay_minutes": 954,
+        "delay_rate_pct": 88.9,
+        "avg_delay_minutes": 59.6
+      },
+      "United Airlines": {
+        "total": 36,
+        "delayed": 27,
+        "total_delay_minutes": 1510,
+        "delay_rate_pct": 75.0,
+        "avg_delay_minutes": 55.9
+      },
+      "Brussels Airlines": {
+        "total": 4,
+        "delayed": 3,
+        "total_delay_minutes": 113,
+        "delay_rate_pct": 75.0,
+        "avg_delay_minutes": 37.7
+      },
+      "Austrian Airlines": {
+        "total": 4,
+        "delayed": 3,
+        "total_delay_minutes": 113,
+        "delay_rate_pct": 75.0,
+        "avg_delay_minutes": 37.7
+      },
+      "Swiss": {
+        "total": 5,
+        "delayed": 4,
+        "total_delay_minutes": 100,
+        "delay_rate_pct": 80.0,
+        "avg_delay_minutes": 25.0
+      },
+      "Lufthansa": {
+        "total": 15,
+        "delayed": 14,
+        "total_delay_minutes": 669,
+        "delay_rate_pct": 93.3,
+        "avg_delay_minutes": 47.8
+      },
+      "Air Canada": {
+        "total": 18,
+        "delayed": 15,
+        "total_delay_minutes": 770,
+        "delay_rate_pct": 83.3,
+        "avg_delay_minutes": 51.3
+      },
+      "AlphaSky": {
+        "total": 8,
+        "delayed": 8,
+        "total_delay_minutes": 319,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 39.9
+      },
+      "JetBlue": {
+        "total": 10,
+        "delayed": 6,
+        "total_delay_minutes": 197,
+        "delay_rate_pct": 60.0,
+        "avg_delay_minutes": 32.8
+      },
+      "Royal Jordanian": {
+        "total": 7,
+        "delayed": 5,
+        "total_delay_minutes": 242,
+        "delay_rate_pct": 71.4,
+        "avg_delay_minutes": 48.4
+      },
+      "Porter Airlines Canada": {
+        "total": 3,
+        "delayed": 2,
+        "total_delay_minutes": 173,
+        "delay_rate_pct": 66.7,
+        "avg_delay_minutes": 86.5
+      },
+      "Gulf Air": {
+        "total": 16,
+        "delayed": 11,
+        "total_delay_minutes": 709,
+        "delay_rate_pct": 68.8,
+        "avg_delay_minutes": 64.5
+      },
+      "British Airways": {
+        "total": 22,
+        "delayed": 15,
+        "total_delay_minutes": 647,
+        "delay_rate_pct": 68.2,
+        "avg_delay_minutes": 43.1
+      },
+      "GOL": {
+        "total": 4,
+        "delayed": 3,
+        "total_delay_minutes": 114,
+        "delay_rate_pct": 75.0,
+        "avg_delay_minutes": 38.0
+      },
+      "Qantas": {
+        "total": 5,
+        "delayed": 3,
+        "total_delay_minutes": 143,
+        "delay_rate_pct": 60.0,
+        "avg_delay_minutes": 47.7
+      },
+      "Malaysia Airlines": {
+        "total": 8,
+        "delayed": 7,
+        "total_delay_minutes": 199,
+        "delay_rate_pct": 87.5,
+        "avg_delay_minutes": 28.4
+      },
+      "Air New Zealand": {
+        "total": 5,
+        "delayed": 3,
+        "total_delay_minutes": 65,
+        "delay_rate_pct": 60.0,
+        "avg_delay_minutes": 21.7
+      },
+      "Ethiopian Airlines": {
+        "total": 2,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      },
+      "SriLankan Airlines": {
+        "total": 4,
+        "delayed": 3,
+        "total_delay_minutes": 77,
+        "delay_rate_pct": 75.0,
+        "avg_delay_minutes": 25.7
+      },
+      "Virgin Australia": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 20,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 20.0
+      },
+      "Pakistan International Airlines": {
+        "total": 2,
+        "delayed": 1,
+        "total_delay_minutes": 36,
+        "delay_rate_pct": 50.0,
+        "avg_delay_minutes": 36.0
+      },
+      "Uzbekistan Airways": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 36,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 36.0
+      },
+      "IndiGo": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 36,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 36.0
+      },
+      "Singapore Airlines": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 125,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 125.0
+      },
+      "RwandAir": {
+        "total": 2,
+        "delayed": 2,
+        "total_delay_minutes": 51,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 25.5
+      },
+      "Oman Air": {
+        "total": 2,
+        "delayed": 2,
+        "total_delay_minutes": 51,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 25.5
+      },
+      "Cathay Pacific": {
+        "total": 4,
+        "delayed": 4,
+        "total_delay_minutes": 188,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 47.0
+      },
+      "Japan Airlines": {
+        "total": 3,
+        "delayed": 1,
+        "total_delay_minutes": 45,
+        "delay_rate_pct": 33.3,
+        "avg_delay_minutes": 45.0
+      },
+      "Allegiant Air": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 43,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 43.0
+      },
+      "Sun Country Airlines": {
+        "total": 3,
+        "delayed": 1,
+        "total_delay_minutes": 34,
+        "delay_rate_pct": 33.3,
+        "avg_delay_minutes": 34.0
+      },
+      "Southwest Airlines": {
+        "total": 16,
+        "delayed": 10,
+        "total_delay_minutes": 444,
+        "delay_rate_pct": 62.5,
+        "avg_delay_minutes": 44.4
+      },
+      "Silverhawk Aviation": {
+        "total": 1,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      },
+      "Secure Air Charter": {
+        "total": 2,
+        "delayed": 1,
+        "total_delay_minutes": 152,
+        "delay_rate_pct": 50.0,
+        "avg_delay_minutes": 152.0
+      },
+      "avianca": {
+        "total": 2,
+        "delayed": 1,
+        "total_delay_minutes": 17,
+        "delay_rate_pct": 50.0,
+        "avg_delay_minutes": 17.0
+      },
+      "TAP Air Portugal": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 35,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 35.0
+      },
+      "Etihad Airways": {
+        "total": 3,
+        "delayed": 1,
+        "total_delay_minutes": 35,
+        "delay_rate_pct": 33.3,
+        "avg_delay_minutes": 35.0
+      },
+      "El Al": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 19,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 19.0
+      },
+      "Porter": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 23,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 23.0
+      },
+      "Air Transat": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 23,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 23.0
+      },
+      "Breeze Airways": {
+        "total": 6,
+        "delayed": 5,
+        "total_delay_minutes": 108,
+        "delay_rate_pct": 83.3,
+        "avg_delay_minutes": 21.6
+      },
+      "Azul": {
+        "total": 2,
+        "delayed": 1,
+        "total_delay_minutes": 22,
+        "delay_rate_pct": 50.0,
+        "avg_delay_minutes": 22.0
+      },
+      "Aero": {
+        "total": 1,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      },
+      "Flexjet": {
+        "total": 7,
+        "delayed": 3,
+        "total_delay_minutes": 91,
+        "delay_rate_pct": 42.9,
+        "avg_delay_minutes": 30.3
+      },
+      "NetJets": {
+        "total": 8,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      },
+      "JSX": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 33,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 33.0
+      },
+      "Kalitta Charters": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 45,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 45.0
+      },
+      "All Nippon Airways": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 20,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 20.0
+      },
+      "Labcorp": {
+        "total": 2,
+        "delayed": 2,
+        "total_delay_minutes": 65,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 32.5
+      },
+      "GTA Air": {
+        "total": 2,
+        "delayed": 1,
+        "total_delay_minutes": 29,
+        "delay_rate_pct": 50.0,
+        "avg_delay_minutes": 29.0
+      },
+      "JetRight": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 22,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 22.0
+      },
+      "SkyWest Airlines": {
+        "total": 1,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      },
+      "BellAir": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 31,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 31.0
+      },
+      "Summit Aviation": {
+        "total": 1,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      },
+      "PlaneSense": {
+        "total": 1,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      },
+      "Tradewind Aviation": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 16,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 16.0
+      },
+      "UPS": {
+        "total": 1,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      },
+      "Wheels Up": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 21,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 21.0
+      },
+      "Discover Airlines": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 29,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 29.0
+      },
+      "Fly2Sky": {
+        "total": 1,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      },
+      "Avelo Airlines": {
+        "total": 1,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      }
+    }
   }
 ]
