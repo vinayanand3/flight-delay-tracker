@@ -1,0 +1,3230 @@
+{
+  "date": "2026-12-14",
+  "flights": [
+    {
+      "flight_iata": "KE5368",
+      "flight_icao": "KAL5368",
+      "airline_name": "Korean Air",
+      "airline_iata": "KE",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A26",
+        "scheduled": "2026-12-14T09:45:00+00:00",
+        "estimated": "2026-12-14T09:45:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "arrival": {
+        "airport": "Sky Harbor International",
+        "iata": "PHX",
+        "terminal": "3",
+        "gate": "F9",
+        "scheduled": "2026-12-14T12:06:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 0,
+      "delay_category": "on_time"
+    },
+    {
+      "flight_iata": "WS8080",
+      "flight_icao": "WJA8080",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "D8",
+        "scheduled": "2026-12-14T09:45:00+00:00",
+        "estimated": "2026-12-14T09:45:00+00:00",
+        "actual": null,
+        "delay_minutes": 1
+      },
+      "arrival": {
+        "airport": "Dallas/Fort Worth International",
+        "iata": "DFW",
+        "terminal": "E",
+        "gate": "E16",
+        "scheduled": "2026-12-14T11:16:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 1,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "LA6589",
+      "flight_icao": "LAN6589",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "D8",
+        "scheduled": "2026-12-14T09:45:00+00:00",
+        "estimated": "2026-12-14T09:45:00+00:00",
+        "actual": null,
+        "delay_minutes": 1
+      },
+      "arrival": {
+        "airport": "Dallas/Fort Worth International",
+        "iata": "DFW",
+        "terminal": "E",
+        "gate": "E16",
+        "scheduled": "2026-12-14T11:16:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 1,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "KE3706",
+      "flight_icao": "KAL3706",
+      "airline_name": "Korean Air",
+      "airline_iata": "KE",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "D8",
+        "scheduled": "2026-12-14T09:45:00+00:00",
+        "estimated": "2026-12-14T09:45:00+00:00",
+        "actual": null,
+        "delay_minutes": 1
+      },
+      "arrival": {
+        "airport": "Dallas/Fort Worth International",
+        "iata": "DFW",
+        "terminal": "E",
+        "gate": "E16",
+        "scheduled": "2026-12-14T11:16:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 1,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "AM3150",
+      "flight_icao": "AMX3150",
+      "airline_name": "Aeromexico",
+      "airline_iata": "AM",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "D8",
+        "scheduled": "2026-12-14T09:45:00+00:00",
+        "estimated": "2026-12-14T09:45:00+00:00",
+        "actual": null,
+        "delay_minutes": 1
+      },
+      "arrival": {
+        "airport": "Dallas/Fort Worth International",
+        "iata": "DFW",
+        "terminal": "E",
+        "gate": "E16",
+        "scheduled": "2026-12-14T11:16:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 1,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "WS5537",
+      "flight_icao": "WJA5537",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "C46",
+        "scheduled": "2026-12-14T09:45:00+00:00",
+        "estimated": "2026-12-14T09:45:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "arrival": {
+        "airport": "Salt Lake City International",
+        "iata": "SLC",
+        "terminal": "M",
+        "gate": "A32",
+        "scheduled": "2026-12-14T12:06:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 0,
+      "delay_category": "on_time"
+    },
+    {
+      "flight_iata": "LA6326",
+      "flight_icao": "LAN6326",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "C46",
+        "scheduled": "2026-12-14T09:45:00+00:00",
+        "estimated": "2026-12-14T09:45:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "arrival": {
+        "airport": "Salt Lake City International",
+        "iata": "SLC",
+        "terminal": "M",
+        "gate": "A32",
+        "scheduled": "2026-12-14T12:06:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 0,
+      "delay_category": "on_time"
+    },
+    {
+      "flight_iata": "WS8686",
+      "flight_icao": "WJA8686",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A32",
+        "scheduled": "2026-12-14T09:40:00+00:00",
+        "estimated": "2026-12-14T09:40:00+00:00",
+        "actual": null,
+        "delay_minutes": 96
+      },
+      "arrival": {
+        "airport": "Miami International Airport",
+        "iata": "MIA",
+        "terminal": "S",
+        "gate": "H7",
+        "scheduled": "2026-12-14T11:42:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 96,
+      "delay_category": "significant"
+    },
+    {
+      "flight_iata": "LA6183",
+      "flight_icao": "LAN6183",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A32",
+        "scheduled": "2026-12-14T09:40:00+00:00",
+        "estimated": "2026-12-14T09:40:00+00:00",
+        "actual": null,
+        "delay_minutes": 96
+      },
+      "arrival": {
+        "airport": "Miami International Airport",
+        "iata": "MIA",
+        "terminal": "S",
+        "gate": "H7",
+        "scheduled": "2026-12-14T11:42:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 96,
+      "delay_category": "significant"
+    },
+    {
+      "flight_iata": "KE5353",
+      "flight_icao": "KAL5353",
+      "airline_name": "Korean Air",
+      "airline_iata": "KE",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A32",
+        "scheduled": "2026-12-14T09:40:00+00:00",
+        "estimated": "2026-12-14T09:40:00+00:00",
+        "actual": null,
+        "delay_minutes": 96
+      },
+      "arrival": {
+        "airport": "Miami International Airport",
+        "iata": "MIA",
+        "terminal": "S",
+        "gate": "H7",
+        "scheduled": "2026-12-14T11:42:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 96,
+      "delay_category": "significant"
+    },
+    {
+      "flight_iata": "AM4511",
+      "flight_icao": "AMX4511",
+      "airline_name": "Aeromexico",
+      "airline_iata": "AM",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A32",
+        "scheduled": "2026-12-14T09:40:00+00:00",
+        "estimated": "2026-12-14T09:40:00+00:00",
+        "actual": null,
+        "delay_minutes": 96
+      },
+      "arrival": {
+        "airport": "Miami International Airport",
+        "iata": "MIA",
+        "terminal": "S",
+        "gate": "H7",
+        "scheduled": "2026-12-14T11:42:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 96,
+      "delay_category": "significant"
+    },
+    {
+      "flight_iata": "VS3919",
+      "flight_icao": "VIR3919",
+      "airline_name": "Virgin Atlantic",
+      "airline_iata": "VS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "E7",
+        "scheduled": "2026-12-14T09:32:00+00:00",
+        "estimated": "2026-12-14T09:32:00+00:00",
+        "actual": "2026-12-14T09:51:00+00:00",
+        "delay_minutes": 19
+      },
+      "arrival": {
+        "airport": "El Nuevo Dorado International",
+        "iata": "BOG",
+        "terminal": "1",
+        "gate": "A1",
+        "scheduled": "2026-12-14T14:25:00+00:00",
+        "estimated": "2026-12-14T14:06:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 19,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "1I906",
+      "flight_icao": "EJA906",
+      "airline_name": "NetJets",
+      "airline_iata": "1I",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": null,
+        "gate": null,
+        "scheduled": "2026-12-14T10:00:00+00:00",
+        "estimated": "2026-12-14T10:00:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "arrival": {
+        "airport": "Roanoke Regional Airport",
+        "iata": "ROA",
+        "terminal": null,
+        "gate": null,
+        "scheduled": "2026-12-14T11:00:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": "C68A",
+      "is_delayed": false,
+      "max_delay_minutes": 0,
+      "delay_category": "on_time"
+    },
+    {
+      "flight_iata": "LA6363",
+      "flight_icao": "LAN6363",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "E7",
+        "scheduled": "2026-12-14T09:32:00+00:00",
+        "estimated": "2026-12-14T09:32:00+00:00",
+        "actual": "2026-12-14T09:51:00+00:00",
+        "delay_minutes": 19
+      },
+      "arrival": {
+        "airport": "El Nuevo Dorado International",
+        "iata": "BOG",
+        "terminal": "1",
+        "gate": "A1",
+        "scheduled": "2026-12-14T14:25:00+00:00",
+        "estimated": "2026-12-14T14:06:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 19,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "KL6809",
+      "flight_icao": "KLM6809",
+      "airline_name": "KLM",
+      "airline_iata": "KL",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "E7",
+        "scheduled": "2026-12-14T09:32:00+00:00",
+        "estimated": "2026-12-14T09:32:00+00:00",
+        "actual": "2026-12-14T09:51:00+00:00",
+        "delay_minutes": 19
+      },
+      "arrival": {
+        "airport": "El Nuevo Dorado International",
+        "iata": "BOG",
+        "terminal": "1",
+        "gate": "A1",
+        "scheduled": "2026-12-14T14:25:00+00:00",
+        "estimated": "2026-12-14T14:06:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 19,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "WS8418",
+      "flight_icao": "WJA8418",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "D30",
+        "scheduled": "2026-12-14T09:30:00+00:00",
+        "estimated": "2026-12-14T09:30:00+00:00",
+        "actual": null,
+        "delay_minutes": 23
+      },
+      "arrival": {
+        "airport": "Detroit Metropolitan Wayne County",
+        "iata": "DTW",
+        "terminal": "M",
+        "gate": "A27",
+        "scheduled": "2026-12-14T11:32:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 23,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "LA6199",
+      "flight_icao": "LAN6199",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "D30",
+        "scheduled": "2026-12-14T09:30:00+00:00",
+        "estimated": "2026-12-14T09:30:00+00:00",
+        "actual": null,
+        "delay_minutes": 23
+      },
+      "arrival": {
+        "airport": "Detroit Metropolitan Wayne County",
+        "iata": "DTW",
+        "terminal": "M",
+        "gate": "A27",
+        "scheduled": "2026-12-14T11:32:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 23,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "LA6220",
+      "flight_icao": "LAN6220",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A7",
+        "scheduled": "2026-12-14T09:30:00+00:00",
+        "estimated": "2026-12-14T09:30:00+00:00",
+        "actual": null,
+        "delay_minutes": 29
+      },
+      "arrival": {
+        "airport": "LaGuardia",
+        "iata": "LGA",
+        "terminal": "C",
+        "gate": "88B",
+        "scheduled": "2026-12-14T11:43:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 29,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "VN3011",
+      "flight_icao": "HVN3011",
+      "airline_name": "Vietnam Airlines",
+      "airline_iata": "VN",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "E17",
+        "scheduled": "2026-12-14T09:30:00+00:00",
+        "estimated": "2026-12-14T09:30:00+00:00",
+        "actual": null,
+        "delay_minutes": 70
+      },
+      "arrival": {
+        "airport": "Haneda Airport",
+        "iata": "HND",
+        "terminal": "3",
+        "gate": "143",
+        "scheduled": "2026-12-15T14:05:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 70,
+      "delay_category": "significant"
+    },
+    {
+      "flight_iata": "KE5040",
+      "flight_icao": "KAL5040",
+      "airline_name": "Korean Air",
+      "airline_iata": "KE",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "F4",
+        "scheduled": "2026-12-14T09:25:00+00:00",
+        "estimated": "2026-12-14T09:25:00+00:00",
+        "actual": "2026-12-14T09:44:00+00:00",
+        "delay_minutes": 19
+      },
+      "arrival": {
+        "airport": "Seoul (Incheon)",
+        "iata": "ICN",
+        "terminal": "2",
+        "gate": "266",
+        "scheduled": "2026-12-15T15:30:00+00:00",
+        "estimated": "2026-12-15T14:49:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 19,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "Y42761",
+      "flight_icao": "VOI2761",
+      "airline_name": "Volaris",
+      "airline_iata": "Y4",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "N",
+        "gate": "C5",
+        "scheduled": "2026-12-14T09:23:00+00:00",
+        "estimated": "2026-12-14T09:23:00+00:00",
+        "actual": null,
+        "delay_minutes": 27
+      },
+      "arrival": {
+        "airport": "Los Angeles International",
+        "iata": "LAX",
+        "terminal": "1",
+        "gate": null,
+        "scheduled": "2026-12-14T11:32:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 27,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "LA6170",
+      "flight_icao": "LAN6170",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A29",
+        "scheduled": "2026-12-14T09:20:00+00:00",
+        "estimated": "2026-12-14T09:20:00+00:00",
+        "actual": "2026-12-14T09:36:00+00:00",
+        "delay_minutes": 16
+      },
+      "arrival": {
+        "airport": "Los Angeles International",
+        "iata": "LAX",
+        "terminal": "3",
+        "gate": "36",
+        "scheduled": "2026-12-14T11:23:00+00:00",
+        "estimated": "2026-12-14T10:55:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 16,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "IB4415",
+      "flight_icao": "IBE4415",
+      "airline_name": "Iberia",
+      "airline_iata": "IB",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "N",
+        "gate": "T10",
+        "scheduled": "2026-12-14T09:15:00+00:00",
+        "estimated": "2026-12-14T09:15:00+00:00",
+        "actual": "2026-12-14T09:52:00+00:00",
+        "delay_minutes": 37
+      },
+      "arrival": {
+        "airport": "Miami International Airport",
+        "iata": "MIA",
+        "terminal": "D",
+        "gate": "D6",
+        "scheduled": "2026-12-14T11:19:00+00:00",
+        "estimated": "2026-12-14T11:24:00+00:00",
+        "actual": null,
+        "delay_minutes": 5
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 37,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "WS6381",
+      "flight_icao": "WJA6381",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "B19",
+        "scheduled": "2026-12-14T09:08:00+00:00",
+        "estimated": "2026-12-14T09:08:00+00:00",
+        "actual": "2026-12-14T09:22:00+00:00",
+        "delay_minutes": 14
+      },
+      "arrival": {
+        "airport": "Chicago O'hare International",
+        "iata": "ORD",
+        "terminal": "5",
+        "gate": "M8",
+        "scheduled": "2026-12-14T10:25:00+00:00",
+        "estimated": "2026-12-14T09:49:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 14,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "LA6161",
+      "flight_icao": "LAN6161",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "B19",
+        "scheduled": "2026-12-14T09:08:00+00:00",
+        "estimated": "2026-12-14T09:08:00+00:00",
+        "actual": "2026-12-14T09:22:00+00:00",
+        "delay_minutes": 14
+      },
+      "arrival": {
+        "airport": "Chicago O'hare International",
+        "iata": "ORD",
+        "terminal": "5",
+        "gate": "M8",
+        "scheduled": "2026-12-14T10:25:00+00:00",
+        "estimated": "2026-12-14T09:49:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 14,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "AM4235",
+      "flight_icao": "AMX4235",
+      "airline_name": "Aeromexico",
+      "airline_iata": "AM",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "B19",
+        "scheduled": "2026-12-14T09:08:00+00:00",
+        "estimated": "2026-12-14T09:08:00+00:00",
+        "actual": "2026-12-14T09:22:00+00:00",
+        "delay_minutes": 14
+      },
+      "arrival": {
+        "airport": "Chicago O'hare International",
+        "iata": "ORD",
+        "terminal": "5",
+        "gate": "M8",
+        "scheduled": "2026-12-14T10:25:00+00:00",
+        "estimated": "2026-12-14T09:49:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 14,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "WK5145",
+      "flight_icao": "EDW5145",
+      "airline_name": "Delta Air Lines",
+      "airline_iata": "WK",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "C40",
+        "scheduled": "2026-12-14T09:17:00+00:00",
+        "estimated": "2026-12-14T09:17:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "arrival": {
+        "airport": "Shreveport Regional Airport",
+        "iata": "SHV",
+        "terminal": "M",
+        "gate": "5",
+        "scheduled": "2026-12-14T10:17:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": "CRJ9",
+      "is_delayed": false,
+      "max_delay_minutes": 0,
+      "delay_category": "on_time"
+    },
+    {
+      "flight_iata": "LA6269",
+      "flight_icao": "LAN6269",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "B24",
+        "scheduled": "2026-12-14T08:35:00+00:00",
+        "estimated": "2026-12-14T08:35:00+00:00",
+        "actual": "2026-12-14T08:59:00+00:00",
+        "delay_minutes": 24
+      },
+      "arrival": {
+        "airport": "Minneapolis - St. Paul International",
+        "iata": "MSP",
+        "terminal": "1",
+        "gate": "G18",
+        "scheduled": "2026-12-14T10:17:00+00:00",
+        "estimated": "2026-12-14T09:57:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 24,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "AC5419",
+      "flight_icao": "ACA5419",
+      "airline_name": "Air Canada",
+      "airline_iata": "AC",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "N",
+        "gate": "T16",
+        "scheduled": "2026-12-14T08:30:00+00:00",
+        "estimated": "2026-12-14T08:30:00+00:00",
+        "actual": "2026-12-14T09:12:00+00:00",
+        "delay_minutes": 42
+      },
+      "arrival": {
+        "airport": "Denver International",
+        "iata": "DEN",
+        "terminal": null,
+        "gate": "B31",
+        "scheduled": "2026-12-14T10:02:00+00:00",
+        "estimated": "2026-12-14T10:03:00+00:00",
+        "actual": null,
+        "delay_minutes": 1
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 42,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "WS6587",
+      "flight_icao": "WJA6587",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A19",
+        "scheduled": "2026-12-14T08:30:00+00:00",
+        "estimated": "2026-12-14T08:30:00+00:00",
+        "actual": "2026-12-14T08:52:00+00:00",
+        "delay_minutes": 22
+      },
+      "arrival": {
+        "airport": "Logan International",
+        "iata": "BOS",
+        "terminal": "A",
+        "gate": "A14",
+        "scheduled": "2026-12-14T11:01:00+00:00",
+        "estimated": "2026-12-14T10:43:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 22,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "LA8935",
+      "flight_icao": "LAN8935",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A19",
+        "scheduled": "2026-12-14T08:30:00+00:00",
+        "estimated": "2026-12-14T08:30:00+00:00",
+        "actual": "2026-12-14T08:52:00+00:00",
+        "delay_minutes": 22
+      },
+      "arrival": {
+        "airport": "Logan International",
+        "iata": "BOS",
+        "terminal": "A",
+        "gate": "A14",
+        "scheduled": "2026-12-14T11:01:00+00:00",
+        "estimated": "2026-12-14T10:43:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 22,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "WN3130",
+      "flight_icao": "SWA3130",
+      "airline_name": "Southwest Airlines",
+      "airline_iata": "WN",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": null,
+        "gate": null,
+        "scheduled": "2026-12-14T08:50:00+00:00",
+        "estimated": "2026-12-14T08:50:00+00:00",
+        "actual": null,
+        "delay_minutes": 12
+      },
+      "arrival": {
+        "airport": "Lambert-St. Louis International",
+        "iata": "STL",
+        "terminal": null,
+        "gate": "E8",
+        "scheduled": "2026-12-14T09:30:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 12,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "KL6483",
+      "flight_icao": "KLM6483",
+      "airline_name": "KLM",
+      "airline_iata": "KL",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "E27",
+        "scheduled": "2026-12-14T08:20:00+00:00",
+        "estimated": "2026-12-14T08:20:00+00:00",
+        "actual": "2026-12-14T08:48:00+00:00",
+        "delay_minutes": 28
+      },
+      "arrival": {
+        "airport": "Internacional Benito Juarez",
+        "iata": "MEX",
+        "terminal": "2",
+        "gate": "OPS",
+        "scheduled": "2026-12-14T11:15:00+00:00",
+        "estimated": "2026-12-14T11:19:00+00:00",
+        "actual": null,
+        "delay_minutes": 4
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 28,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "AA2144",
+      "flight_icao": "AAL2144",
+      "airline_name": "American Airlines",
+      "airline_iata": "AA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": null,
+        "gate": null,
+        "scheduled": "2026-12-14T09:36:00+00:00",
+        "estimated": "2026-12-14T09:36:00+00:00",
+        "actual": null,
+        "delay_minutes": 34
+      },
+      "arrival": {
+        "airport": "Miami International Airport",
+        "iata": "MIA",
+        "terminal": "N",
+        "gate": "D31",
+        "scheduled": "2026-12-14T11:30:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": "B738",
+      "is_delayed": true,
+      "max_delay_minutes": 34,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "G36091",
+      "flight_icao": "GLO6091",
+      "airline_name": "GOL",
+      "airline_iata": "G3",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": null,
+        "gate": null,
+        "scheduled": "2026-12-14T09:36:00+00:00",
+        "estimated": "2026-12-14T09:36:00+00:00",
+        "actual": null,
+        "delay_minutes": 34
+      },
+      "arrival": {
+        "airport": "Miami International Airport",
+        "iata": "MIA",
+        "terminal": "N",
+        "gate": "D31",
+        "scheduled": "2026-12-14T11:30:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 34,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "WS6612",
+      "flight_icao": "WJA6612",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A15",
+        "scheduled": "2026-12-14T08:30:00+00:00",
+        "estimated": "2026-12-14T08:30:00+00:00",
+        "actual": "2026-12-14T08:54:00+00:00",
+        "delay_minutes": 24
+      },
+      "arrival": {
+        "airport": "LaGuardia",
+        "iata": "LGA",
+        "terminal": "C",
+        "gate": "82",
+        "scheduled": "2026-12-14T10:40:00+00:00",
+        "estimated": "2026-12-14T10:30:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 24,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "LA6393",
+      "flight_icao": "LAN6393",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A15",
+        "scheduled": "2026-12-14T08:30:00+00:00",
+        "estimated": "2026-12-14T08:30:00+00:00",
+        "actual": "2026-12-14T08:54:00+00:00",
+        "delay_minutes": 24
+      },
+      "arrival": {
+        "airport": "LaGuardia",
+        "iata": "LGA",
+        "terminal": "C",
+        "gate": "82",
+        "scheduled": "2026-12-14T10:40:00+00:00",
+        "estimated": "2026-12-14T10:30:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 24,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "LA5059",
+      "flight_icao": "LAN5059",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "C34",
+        "scheduled": "2026-12-14T08:15:00+00:00",
+        "estimated": "2026-12-14T08:15:00+00:00",
+        "actual": null,
+        "delay_minutes": 38
+      },
+      "arrival": {
+        "airport": "Denver International",
+        "iata": "DEN",
+        "terminal": "A",
+        "gate": "A52",
+        "scheduled": "2026-12-14T09:40:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 38,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "LA6731",
+      "flight_icao": "LAN6731",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "B36",
+        "scheduled": "2026-12-14T08:55:00+00:00",
+        "estimated": "2026-12-14T08:55:00+00:00",
+        "actual": "2026-12-14T09:09:00+00:00",
+        "delay_minutes": 14
+      },
+      "arrival": {
+        "airport": "Sacramento International",
+        "iata": "SMF",
+        "terminal": "A",
+        "gate": "3",
+        "scheduled": "2026-12-14T11:10:00+00:00",
+        "estimated": "2026-12-14T10:39:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 14,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "LA6726",
+      "flight_icao": "LAN6726",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "B32",
+        "scheduled": "2026-12-14T09:40:00+00:00",
+        "estimated": "2026-12-14T09:40:00+00:00",
+        "actual": "2026-12-14T09:48:00+00:00",
+        "delay_minutes": 8
+      },
+      "arrival": {
+        "airport": "Mineta San Jose International Airport",
+        "iata": "SJC",
+        "terminal": "A",
+        "gate": "12",
+        "scheduled": "2026-12-14T11:55:00+00:00",
+        "estimated": "2026-12-14T11:26:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 8,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "UA8569",
+      "flight_icao": "UAL8569",
+      "airline_name": "United Airlines",
+      "airline_iata": "UA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "F",
+        "gate": "F9",
+        "scheduled": "2026-12-14T08:25:00+00:00",
+        "estimated": "2026-12-14T08:25:00+00:00",
+        "actual": "2026-12-14T08:58:00+00:00",
+        "delay_minutes": 33
+      },
+      "arrival": {
+        "airport": "Lester B. Pearson International",
+        "iata": "YYZ",
+        "terminal": "1",
+        "gate": "F62",
+        "scheduled": "2026-12-14T10:50:00+00:00",
+        "estimated": "2026-12-14T10:38:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 33,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "WS6521",
+      "flight_icao": "WJA6521",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A10",
+        "scheduled": "2026-12-14T08:10:00+00:00",
+        "estimated": "2026-12-14T08:10:00+00:00",
+        "actual": "2026-12-14T08:36:00+00:00",
+        "delay_minutes": 26
+      },
+      "arrival": {
+        "airport": "Los Angeles International",
+        "iata": "LAX",
+        "terminal": "3",
+        "gate": "31",
+        "scheduled": "2026-12-14T10:05:00+00:00",
+        "estimated": "2026-12-14T09:50:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 26,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "KL6849",
+      "flight_icao": "KLM6849",
+      "airline_name": "KLM",
+      "airline_iata": "KL",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "E14",
+        "scheduled": "2026-12-14T09:41:00+00:00",
+        "estimated": "2026-12-14T09:41:00+00:00",
+        "actual": null,
+        "delay_minutes": 58
+      },
+      "arrival": {
+        "airport": "Hewanorra",
+        "iata": "UVF",
+        "terminal": null,
+        "gate": null,
+        "scheduled": "2026-12-14T15:04:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 58,
+      "delay_category": "significant"
+    },
+    {
+      "flight_iata": "LA7028",
+      "flight_icao": "LAN7028",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A12",
+        "scheduled": "2026-12-14T09:18:00+00:00",
+        "estimated": "2026-12-14T09:18:00+00:00",
+        "actual": "2026-12-14T09:34:00+00:00",
+        "delay_minutes": 16
+      },
+      "arrival": {
+        "airport": "Ontario International",
+        "iata": "ONT",
+        "terminal": "2",
+        "gate": "209",
+        "scheduled": "2026-12-14T11:07:00+00:00",
+        "estimated": "2026-12-14T10:42:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 16,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "KL7149",
+      "flight_icao": "KLM7149",
+      "airline_name": "KLM",
+      "airline_iata": "KL",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "E37",
+        "scheduled": "2026-12-14T09:40:00+00:00",
+        "estimated": "2026-12-14T09:40:00+00:00",
+        "actual": null,
+        "delay_minutes": 64
+      },
+      "arrival": {
+        "airport": "Daniel Oduber International",
+        "iata": "LIR",
+        "terminal": "M",
+        "gate": "05",
+        "scheduled": "2026-12-14T12:45:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 64,
+      "delay_category": "significant"
+    },
+    {
+      "flight_iata": "VS4955",
+      "flight_icao": "VIR4955",
+      "airline_name": "Virgin Atlantic",
+      "airline_iata": "VS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "E33",
+        "scheduled": "2026-12-14T09:47:00+00:00",
+        "estimated": "2026-12-14T09:47:00+00:00",
+        "actual": "2026-12-14T09:57:00+00:00",
+        "delay_minutes": 10
+      },
+      "arrival": {
+        "airport": "Don Miguel Hidalgo y Costilla International",
+        "iata": "GDL",
+        "terminal": "1",
+        "gate": "04",
+        "scheduled": "2026-12-14T12:47:00+00:00",
+        "estimated": "2026-12-14T12:35:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 10,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "KL6837",
+      "flight_icao": "KLM6837",
+      "airline_name": "KLM",
+      "airline_iata": "KL",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "E33",
+        "scheduled": "2026-12-14T09:47:00+00:00",
+        "estimated": "2026-12-14T09:47:00+00:00",
+        "actual": "2026-12-14T09:57:00+00:00",
+        "delay_minutes": 10
+      },
+      "arrival": {
+        "airport": "Don Miguel Hidalgo y Costilla International",
+        "iata": "GDL",
+        "terminal": "1",
+        "gate": "04",
+        "scheduled": "2026-12-14T12:47:00+00:00",
+        "estimated": "2026-12-14T12:35:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 10,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "KE7583",
+      "flight_icao": "KAL7583",
+      "airline_name": "Korean Air",
+      "airline_iata": "KE",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "E33",
+        "scheduled": "2026-12-14T09:47:00+00:00",
+        "estimated": "2026-12-14T09:47:00+00:00",
+        "actual": "2026-12-14T09:57:00+00:00",
+        "delay_minutes": 10
+      },
+      "arrival": {
+        "airport": "Don Miguel Hidalgo y Costilla International",
+        "iata": "GDL",
+        "terminal": "1",
+        "gate": "04",
+        "scheduled": "2026-12-14T12:47:00+00:00",
+        "estimated": "2026-12-14T12:35:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 10,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "AM5341",
+      "flight_icao": "AMX5341",
+      "airline_name": "Aeromexico",
+      "airline_iata": "AM",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "E33",
+        "scheduled": "2026-12-14T09:47:00+00:00",
+        "estimated": "2026-12-14T09:47:00+00:00",
+        "actual": "2026-12-14T09:57:00+00:00",
+        "delay_minutes": 10
+      },
+      "arrival": {
+        "airport": "Don Miguel Hidalgo y Costilla International",
+        "iata": "GDL",
+        "terminal": "1",
+        "gate": "04",
+        "scheduled": "2026-12-14T12:47:00+00:00",
+        "estimated": "2026-12-14T12:35:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 10,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "LA6461",
+      "flight_icao": "LAN6461",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A10",
+        "scheduled": "2026-12-14T08:10:00+00:00",
+        "estimated": "2026-12-14T08:10:00+00:00",
+        "actual": "2026-12-14T08:36:00+00:00",
+        "delay_minutes": 26
+      },
+      "arrival": {
+        "airport": "Los Angeles International",
+        "iata": "LAX",
+        "terminal": "3",
+        "gate": "31",
+        "scheduled": "2026-12-14T10:05:00+00:00",
+        "estimated": "2026-12-14T09:50:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 26,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "AM3220",
+      "flight_icao": "AMX3220",
+      "airline_name": "Aeromexico",
+      "airline_iata": "AM",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A10",
+        "scheduled": "2026-12-14T08:10:00+00:00",
+        "estimated": "2026-12-14T08:10:00+00:00",
+        "actual": "2026-12-14T08:36:00+00:00",
+        "delay_minutes": 26
+      },
+      "arrival": {
+        "airport": "Los Angeles International",
+        "iata": "LAX",
+        "terminal": "3",
+        "gate": "31",
+        "scheduled": "2026-12-14T10:05:00+00:00",
+        "estimated": "2026-12-14T09:50:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 26,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "QK8502",
+      "flight_icao": "JZA8502",
+      "airline_name": "Air Canada",
+      "airline_iata": "QK",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "F",
+        "gate": "F9",
+        "scheduled": "2026-12-14T08:25:00+00:00",
+        "estimated": "2026-12-14T08:25:00+00:00",
+        "actual": "2026-12-14T08:58:00+00:00",
+        "delay_minutes": 33
+      },
+      "arrival": {
+        "airport": "Lester B. Pearson International",
+        "iata": "YYZ",
+        "terminal": "1",
+        "gate": "F62",
+        "scheduled": "2026-12-14T10:50:00+00:00",
+        "estimated": "2026-12-14T10:38:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 33,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "KL6844",
+      "flight_icao": "KLM6844",
+      "airline_name": "KLM",
+      "airline_iata": "KL",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "E9",
+        "scheduled": "2026-12-14T09:40:00+00:00",
+        "estimated": "2026-12-14T09:40:00+00:00",
+        "actual": null,
+        "delay_minutes": 35
+      },
+      "arrival": {
+        "airport": "Ramon Villeda Morales International",
+        "iata": "SAP",
+        "terminal": "M",
+        "gate": "05",
+        "scheduled": "2026-12-14T12:02:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 35,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "KL6780",
+      "flight_icao": "KLM6780",
+      "airline_name": "KLM",
+      "airline_iata": "KL",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "E16",
+        "scheduled": "2026-12-14T08:49:00+00:00",
+        "estimated": "2026-12-14T08:49:00+00:00",
+        "actual": "2026-12-14T09:36:00+00:00",
+        "delay_minutes": 47
+      },
+      "arrival": {
+        "airport": "Punta Cana International",
+        "iata": "PUJ",
+        "terminal": "B",
+        "gate": "B30",
+        "scheduled": "2026-12-14T13:15:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 47,
+      "delay_category": "significant"
+    },
+    {
+      "flight_iata": "G36159",
+      "flight_icao": "GLO6159",
+      "airline_name": "GOL",
+      "airline_iata": "G3",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "N",
+        "gate": "T10",
+        "scheduled": "2026-12-14T09:15:00+00:00",
+        "estimated": "2026-12-14T09:15:00+00:00",
+        "actual": "2026-12-14T09:52:00+00:00",
+        "delay_minutes": 37
+      },
+      "arrival": {
+        "airport": "Miami International Airport",
+        "iata": "MIA",
+        "terminal": "D",
+        "gate": "D6",
+        "scheduled": "2026-12-14T11:19:00+00:00",
+        "estimated": "2026-12-14T11:24:00+00:00",
+        "actual": null,
+        "delay_minutes": 5
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 37,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "BA1706",
+      "flight_icao": "BAW1706",
+      "airline_name": "British Airways",
+      "airline_iata": "BA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "N",
+        "gate": "T10",
+        "scheduled": "2026-12-14T09:15:00+00:00",
+        "estimated": "2026-12-14T09:15:00+00:00",
+        "actual": "2026-12-14T09:52:00+00:00",
+        "delay_minutes": 37
+      },
+      "arrival": {
+        "airport": "Miami International Airport",
+        "iata": "MIA",
+        "terminal": "D",
+        "gate": "D6",
+        "scheduled": "2026-12-14T11:19:00+00:00",
+        "estimated": "2026-12-14T11:24:00+00:00",
+        "actual": null,
+        "delay_minutes": 5
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 37,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "WS7738",
+      "flight_icao": "WJA7738",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "F5",
+        "scheduled": "2026-12-14T08:30:00+00:00",
+        "estimated": "2026-12-14T08:30:00+00:00",
+        "actual": "2026-12-14T09:32:00+00:00",
+        "delay_minutes": 62
+      },
+      "arrival": {
+        "airport": "Miami International Airport",
+        "iata": "MIA",
+        "terminal": "S",
+        "gate": "H9",
+        "scheduled": "2026-12-14T10:33:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 62,
+      "delay_category": "significant"
+    },
+    {
+      "flight_iata": "LA6485",
+      "flight_icao": "LAN6485",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "F5",
+        "scheduled": "2026-12-14T08:30:00+00:00",
+        "estimated": "2026-12-14T08:30:00+00:00",
+        "actual": "2026-12-14T09:32:00+00:00",
+        "delay_minutes": 62
+      },
+      "arrival": {
+        "airport": "Miami International Airport",
+        "iata": "MIA",
+        "terminal": "S",
+        "gate": "H9",
+        "scheduled": "2026-12-14T10:33:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 62,
+      "delay_category": "significant"
+    },
+    {
+      "flight_iata": "LA8581",
+      "flight_icao": "LAN8581",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A31",
+        "scheduled": "2026-12-14T08:10:00+00:00",
+        "estimated": "2026-12-14T08:10:00+00:00",
+        "actual": "2026-12-14T08:20:00+00:00",
+        "delay_minutes": 10
+      },
+      "arrival": {
+        "airport": "Harry Reid International Airport",
+        "iata": "LAS",
+        "terminal": "1",
+        "gate": "D38",
+        "scheduled": "2026-12-14T09:44:00+00:00",
+        "estimated": "2026-12-14T09:10:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 10,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "LA6684",
+      "flight_icao": "LAN6684",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "D36",
+        "scheduled": "2026-12-14T08:55:00+00:00",
+        "estimated": "2026-12-14T08:55:00+00:00",
+        "actual": "2026-12-14T09:03:00+00:00",
+        "delay_minutes": 8
+      },
+      "arrival": {
+        "airport": "Albuquerque International",
+        "iata": "ABQ",
+        "terminal": "M",
+        "gate": "B10",
+        "scheduled": "2026-12-14T10:27:00+00:00",
+        "estimated": "2026-12-14T09:59:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 8,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "WS6300",
+      "flight_icao": "WJA6300",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "D28",
+        "scheduled": "2026-12-14T08:55:00+00:00",
+        "estimated": "2026-12-14T08:55:00+00:00",
+        "actual": "2026-12-14T09:13:00+00:00",
+        "delay_minutes": 18
+      },
+      "arrival": {
+        "airport": "Lester B. Pearson International",
+        "iata": "YYZ",
+        "terminal": "3",
+        "gate": "B11",
+        "scheduled": "2026-12-14T11:10:00+00:00",
+        "estimated": "2026-12-14T10:50:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 18,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "LA8995",
+      "flight_icao": "LAN8995",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "D28",
+        "scheduled": "2026-12-14T08:55:00+00:00",
+        "estimated": "2026-12-14T08:55:00+00:00",
+        "actual": "2026-12-14T09:13:00+00:00",
+        "delay_minutes": 18
+      },
+      "arrival": {
+        "airport": "Lester B. Pearson International",
+        "iata": "YYZ",
+        "terminal": "3",
+        "gate": "B11",
+        "scheduled": "2026-12-14T11:10:00+00:00",
+        "estimated": "2026-12-14T10:50:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 18,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "WS6528",
+      "flight_icao": "WJA6528",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "T1",
+        "scheduled": "2026-12-14T09:00:00+00:00",
+        "estimated": "2026-12-14T09:00:00+00:00",
+        "actual": "2026-12-14T09:06:00+00:00",
+        "delay_minutes": 6
+      },
+      "arrival": {
+        "airport": "Pierre Elliott Trudeau International",
+        "iata": "YUL",
+        "terminal": "M",
+        "gate": "C86",
+        "scheduled": "2026-12-14T11:36:00+00:00",
+        "estimated": "2026-12-14T11:03:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 6,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "LA6332",
+      "flight_icao": "LAN6332",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "T1",
+        "scheduled": "2026-12-14T09:00:00+00:00",
+        "estimated": "2026-12-14T09:00:00+00:00",
+        "actual": "2026-12-14T09:06:00+00:00",
+        "delay_minutes": 6
+      },
+      "arrival": {
+        "airport": "Pierre Elliott Trudeau International",
+        "iata": "YUL",
+        "terminal": "M",
+        "gate": "C86",
+        "scheduled": "2026-12-14T11:36:00+00:00",
+        "estimated": "2026-12-14T11:03:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 6,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "WS6639",
+      "flight_icao": "WJA6639",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A16",
+        "scheduled": "2026-12-14T09:45:00+00:00",
+        "estimated": "2026-12-14T09:45:00+00:00",
+        "actual": "2026-12-14T09:49:00+00:00",
+        "delay_minutes": 4
+      },
+      "arrival": {
+        "airport": "Tampa International",
+        "iata": "TPA",
+        "terminal": "M",
+        "gate": "E66",
+        "scheduled": "2026-12-14T11:15:00+00:00",
+        "estimated": "2026-12-14T10:59:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 4,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "LA6136",
+      "flight_icao": "LAN6136",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A16",
+        "scheduled": "2026-12-14T09:45:00+00:00",
+        "estimated": "2026-12-14T09:45:00+00:00",
+        "actual": "2026-12-14T09:49:00+00:00",
+        "delay_minutes": 4
+      },
+      "arrival": {
+        "airport": "Tampa International",
+        "iata": "TPA",
+        "terminal": "M",
+        "gate": "E66",
+        "scheduled": "2026-12-14T11:15:00+00:00",
+        "estimated": "2026-12-14T10:59:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 4,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "KE3280",
+      "flight_icao": "KAL3280",
+      "airline_name": "Korean Air",
+      "airline_iata": "KE",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A16",
+        "scheduled": "2026-12-14T09:45:00+00:00",
+        "estimated": "2026-12-14T09:45:00+00:00",
+        "actual": "2026-12-14T09:49:00+00:00",
+        "delay_minutes": 4
+      },
+      "arrival": {
+        "airport": "Tampa International",
+        "iata": "TPA",
+        "terminal": "M",
+        "gate": "E66",
+        "scheduled": "2026-12-14T11:15:00+00:00",
+        "estimated": "2026-12-14T10:59:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 4,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "WS7586",
+      "flight_icao": "WJA7586",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "D26",
+        "scheduled": "2026-12-14T09:01:00+00:00",
+        "estimated": "2026-12-14T09:01:00+00:00",
+        "actual": "2026-12-14T09:16:00+00:00",
+        "delay_minutes": 15
+      },
+      "arrival": {
+        "airport": "Syracuse Hancock International Airport",
+        "iata": "SYR",
+        "terminal": "M",
+        "gate": "23",
+        "scheduled": "2026-12-14T11:15:00+00:00",
+        "estimated": "2026-12-14T10:51:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 15,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "LA6727",
+      "flight_icao": "LAN6727",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "D26",
+        "scheduled": "2026-12-14T09:01:00+00:00",
+        "estimated": "2026-12-14T09:01:00+00:00",
+        "actual": "2026-12-14T09:16:00+00:00",
+        "delay_minutes": 15
+      },
+      "arrival": {
+        "airport": "Syracuse Hancock International Airport",
+        "iata": "SYR",
+        "terminal": "M",
+        "gate": "23",
+        "scheduled": "2026-12-14T11:15:00+00:00",
+        "estimated": "2026-12-14T10:51:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 15,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "WS6571",
+      "flight_icao": "WJA6571",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "C40",
+        "scheduled": "2026-12-14T09:17:00+00:00",
+        "estimated": "2026-12-14T09:17:00+00:00",
+        "actual": "2026-12-14T09:26:00+00:00",
+        "delay_minutes": 9
+      },
+      "arrival": {
+        "airport": "Shreveport Regional Airport",
+        "iata": "SHV",
+        "terminal": "M",
+        "gate": "5",
+        "scheduled": "2026-12-14T10:17:00+00:00",
+        "estimated": "2026-12-14T09:59:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 9,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "WS5563",
+      "flight_icao": "WJA5563",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "C40",
+        "scheduled": "2026-12-14T09:17:00+00:00",
+        "estimated": "2026-12-14T09:17:00+00:00",
+        "actual": "2026-12-14T09:26:00+00:00",
+        "delay_minutes": 9
+      },
+      "arrival": {
+        "airport": "Shreveport Regional Airport",
+        "iata": "SHV",
+        "terminal": "M",
+        "gate": "5",
+        "scheduled": "2026-12-14T10:17:00+00:00",
+        "estimated": "2026-12-14T09:59:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 9,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "LA6197",
+      "flight_icao": "LAN6197",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "C40",
+        "scheduled": "2026-12-14T09:17:00+00:00",
+        "estimated": "2026-12-14T09:17:00+00:00",
+        "actual": "2026-12-14T09:26:00+00:00",
+        "delay_minutes": 9
+      },
+      "arrival": {
+        "airport": "Shreveport Regional Airport",
+        "iata": "SHV",
+        "terminal": "M",
+        "gate": "5",
+        "scheduled": "2026-12-14T10:17:00+00:00",
+        "estimated": "2026-12-14T09:59:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 9,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "WS6723",
+      "flight_icao": "WJA6723",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "C52",
+        "scheduled": "2026-12-14T09:50:00+00:00",
+        "estimated": "2026-12-14T09:50:00+00:00",
+        "actual": "2026-12-14T09:55:00+00:00",
+        "delay_minutes": 5
+      },
+      "arrival": {
+        "airport": "Springfield-Branson Rg",
+        "iata": "SGF",
+        "terminal": "M",
+        "gate": "1",
+        "scheduled": "2026-12-14T10:56:00+00:00",
+        "estimated": "2026-12-14T10:24:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 5,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "LA7040",
+      "flight_icao": "LAN7040",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "C52",
+        "scheduled": "2026-12-14T09:50:00+00:00",
+        "estimated": "2026-12-14T09:50:00+00:00",
+        "actual": "2026-12-14T09:55:00+00:00",
+        "delay_minutes": 5
+      },
+      "arrival": {
+        "airport": "Springfield-Branson Rg",
+        "iata": "SGF",
+        "terminal": "M",
+        "gate": "1",
+        "scheduled": "2026-12-14T10:56:00+00:00",
+        "estimated": "2026-12-14T10:24:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 5,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "KE5464",
+      "flight_icao": "KAL5464",
+      "airline_name": "Korean Air",
+      "airline_iata": "KE",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "C52",
+        "scheduled": "2026-12-14T09:50:00+00:00",
+        "estimated": "2026-12-14T09:50:00+00:00",
+        "actual": "2026-12-14T09:55:00+00:00",
+        "delay_minutes": 5
+      },
+      "arrival": {
+        "airport": "Springfield-Branson Rg",
+        "iata": "SGF",
+        "terminal": "M",
+        "gate": "1",
+        "scheduled": "2026-12-14T10:56:00+00:00",
+        "estimated": "2026-12-14T10:24:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 5,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "WS7667",
+      "flight_icao": "WJA7667",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "D35",
+        "scheduled": "2026-12-14T09:26:00+00:00",
+        "estimated": "2026-12-14T09:26:00+00:00",
+        "actual": "2026-12-14T09:32:00+00:00",
+        "delay_minutes": 6
+      },
+      "arrival": {
+        "airport": "Will Rogers World Airport",
+        "iata": "OKC",
+        "terminal": "M",
+        "gate": "26",
+        "scheduled": "2026-12-14T10:50:00+00:00",
+        "estimated": "2026-12-14T10:28:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 6,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "LA7016",
+      "flight_icao": "LAN7016",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "D35",
+        "scheduled": "2026-12-14T09:26:00+00:00",
+        "estimated": "2026-12-14T09:26:00+00:00",
+        "actual": "2026-12-14T09:32:00+00:00",
+        "delay_minutes": 6
+      },
+      "arrival": {
+        "airport": "Will Rogers World Airport",
+        "iata": "OKC",
+        "terminal": "M",
+        "gate": "26",
+        "scheduled": "2026-12-14T10:50:00+00:00",
+        "estimated": "2026-12-14T10:28:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 6,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "VS3913",
+      "flight_icao": "VIR3913",
+      "airline_name": "Virgin Atlantic",
+      "airline_iata": "VS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "A6",
+        "scheduled": "2026-12-14T09:40:00+00:00",
+        "estimated": "2026-12-14T09:40:00+00:00",
+        "actual": null,
+        "delay_minutes": 108
+      },
+      "arrival": {
+        "airport": "Nassau International",
+        "iata": "NAS",
+        "terminal": "C",
+        "gate": "C45",
+        "scheduled": "2026-12-14T11:53:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 108,
+      "delay_category": "significant"
+    },
+    {
+      "flight_iata": "LA6841",
+      "flight_icao": "LAN6841",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "D25",
+        "scheduled": "2026-12-14T09:29:00+00:00",
+        "estimated": "2026-12-14T09:29:00+00:00",
+        "actual": "2026-12-14T09:54:00+00:00",
+        "delay_minutes": 25
+      },
+      "arrival": {
+        "airport": "Dane County Regional",
+        "iata": "MSN",
+        "terminal": "M",
+        "gate": "7",
+        "scheduled": "2026-12-14T10:38:00+00:00",
+        "estimated": "2026-12-14T10:30:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 25,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "WS5510",
+      "flight_icao": "WJA5510",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "C50",
+        "scheduled": "2026-12-14T09:22:00+00:00",
+        "estimated": "2026-12-14T09:22:00+00:00",
+        "actual": "2026-12-14T09:33:00+00:00",
+        "delay_minutes": 11
+      },
+      "arrival": {
+        "airport": "Quad-City",
+        "iata": "MLI",
+        "terminal": "M",
+        "gate": "B9",
+        "scheduled": "2026-12-14T10:26:00+00:00",
+        "estimated": "2026-12-14T10:00:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 11,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "WS7028",
+      "flight_icao": "WJA7028",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "C50",
+        "scheduled": "2026-12-14T09:22:00+00:00",
+        "estimated": "2026-12-14T09:22:00+00:00",
+        "actual": "2026-12-14T09:33:00+00:00",
+        "delay_minutes": 11
+      },
+      "arrival": {
+        "airport": "Quad-City",
+        "iata": "MLI",
+        "terminal": "M",
+        "gate": "B9",
+        "scheduled": "2026-12-14T10:26:00+00:00",
+        "estimated": "2026-12-14T10:00:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 11,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "LA7973",
+      "flight_icao": "LAN7973",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "C50",
+        "scheduled": "2026-12-14T09:22:00+00:00",
+        "estimated": "2026-12-14T09:22:00+00:00",
+        "actual": "2026-12-14T09:33:00+00:00",
+        "delay_minutes": 11
+      },
+      "arrival": {
+        "airport": "Quad-City",
+        "iata": "MLI",
+        "terminal": "M",
+        "gate": "B9",
+        "scheduled": "2026-12-14T10:26:00+00:00",
+        "estimated": "2026-12-14T10:00:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 11,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "WS7263",
+      "flight_icao": "WJA7263",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "D31",
+        "scheduled": "2026-12-14T09:29:00+00:00",
+        "estimated": "2026-12-14T09:29:00+00:00",
+        "actual": "2026-12-14T09:40:00+00:00",
+        "delay_minutes": 11
+      },
+      "arrival": {
+        "airport": "Midway",
+        "iata": "MDW",
+        "terminal": "M",
+        "gate": "A5",
+        "scheduled": "2026-12-14T10:28:00+00:00",
+        "estimated": "2026-12-14T10:03:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 11,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "LA6114",
+      "flight_icao": "LAN6114",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "D31",
+        "scheduled": "2026-12-14T09:29:00+00:00",
+        "estimated": "2026-12-14T09:29:00+00:00",
+        "actual": "2026-12-14T09:40:00+00:00",
+        "delay_minutes": 11
+      },
+      "arrival": {
+        "airport": "Midway",
+        "iata": "MDW",
+        "terminal": "M",
+        "gate": "A5",
+        "scheduled": "2026-12-14T10:28:00+00:00",
+        "estimated": "2026-12-14T10:03:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 11,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "WS7852",
+      "flight_icao": "WJA7852",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "B6",
+        "scheduled": "2026-12-14T09:45:00+00:00",
+        "estimated": "2026-12-14T09:45:00+00:00",
+        "actual": "2026-12-14T09:49:00+00:00",
+        "delay_minutes": 4
+      },
+      "arrival": {
+        "airport": "Kansas City International Airport",
+        "iata": "MCI",
+        "terminal": "M",
+        "gate": "B44",
+        "scheduled": "2026-12-14T11:05:00+00:00",
+        "estimated": "2026-12-14T10:33:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 4,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "LA6243",
+      "flight_icao": "LAN6243",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "B6",
+        "scheduled": "2026-12-14T09:45:00+00:00",
+        "estimated": "2026-12-14T09:45:00+00:00",
+        "actual": "2026-12-14T09:49:00+00:00",
+        "delay_minutes": 4
+      },
+      "arrival": {
+        "airport": "Kansas City International Airport",
+        "iata": "MCI",
+        "terminal": "M",
+        "gate": "B44",
+        "scheduled": "2026-12-14T11:05:00+00:00",
+        "estimated": "2026-12-14T10:33:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 4,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "KE5346",
+      "flight_icao": "KAL5346",
+      "airline_name": "Korean Air",
+      "airline_iata": "KE",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "B6",
+        "scheduled": "2026-12-14T09:45:00+00:00",
+        "estimated": "2026-12-14T09:45:00+00:00",
+        "actual": "2026-12-14T09:49:00+00:00",
+        "delay_minutes": 4
+      },
+      "arrival": {
+        "airport": "Kansas City International Airport",
+        "iata": "MCI",
+        "terminal": "M",
+        "gate": "B44",
+        "scheduled": "2026-12-14T11:05:00+00:00",
+        "estimated": "2026-12-14T10:33:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 4,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "LA5476",
+      "flight_icao": "LAN5476",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "A24",
+        "scheduled": "2026-12-14T09:13:00+00:00",
+        "estimated": "2026-12-14T09:13:00+00:00",
+        "actual": null,
+        "delay_minutes": 62
+      },
+      "arrival": {
+        "airport": "Mid-Continent",
+        "iata": "ICT",
+        "terminal": "M",
+        "gate": "02",
+        "scheduled": "2026-12-14T10:40:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 62,
+      "delay_category": "significant"
+    },
+    {
+      "flight_iata": "CM2125",
+      "flight_icao": "CMP2125",
+      "airline_name": "Copa Airlines",
+      "airline_iata": "CM",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "N",
+        "gate": "T20",
+        "scheduled": "2026-12-14T09:30:00+00:00",
+        "estimated": "2026-12-14T09:30:00+00:00",
+        "actual": "2026-12-14T09:47:00+00:00",
+        "delay_minutes": 17
+      },
+      "arrival": {
+        "airport": "Washington Dulles International",
+        "iata": "IAD",
+        "terminal": null,
+        "gate": "D7",
+        "scheduled": "2026-12-14T11:17:00+00:00",
+        "estimated": "2026-12-14T11:00:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 17,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "WS6615",
+      "flight_icao": "WJA6615",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "T4",
+        "scheduled": "2026-12-14T09:35:00+00:00",
+        "estimated": "2026-12-14T09:35:00+00:00",
+        "actual": null,
+        "delay_minutes": 61
+      },
+      "arrival": {
+        "airport": "Fort Lauderdale\u2013Hollywood International",
+        "iata": "FLL",
+        "terminal": "2",
+        "gate": "D7",
+        "scheduled": "2026-12-14T11:30:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 61,
+      "delay_category": "significant"
+    },
+    {
+      "flight_iata": "LA8490",
+      "flight_icao": "LAN8490",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "T4",
+        "scheduled": "2026-12-14T09:35:00+00:00",
+        "estimated": "2026-12-14T09:35:00+00:00",
+        "actual": null,
+        "delay_minutes": 61
+      },
+      "arrival": {
+        "airport": "Fort Lauderdale\u2013Hollywood International",
+        "iata": "FLL",
+        "terminal": "2",
+        "gate": "D7",
+        "scheduled": "2026-12-14T11:30:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 61,
+      "delay_category": "significant"
+    },
+    {
+      "flight_iata": "LA6831",
+      "flight_icao": "LAN6831",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "D4",
+        "scheduled": "2026-12-14T09:30:00+00:00",
+        "estimated": "2026-12-14T09:30:00+00:00",
+        "actual": null,
+        "delay_minutes": 25
+      },
+      "arrival": {
+        "airport": "Des Moines International",
+        "iata": "DSM",
+        "terminal": "M",
+        "gate": "18",
+        "scheduled": "2026-12-14T10:53:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 25,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "AC3044",
+      "flight_icao": "ACA3044",
+      "airline_name": "Air Canada",
+      "airline_iata": "AC",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "N",
+        "gate": "T18",
+        "scheduled": "2026-12-14T09:40:00+00:00",
+        "estimated": "2026-12-14T09:40:00+00:00",
+        "actual": null,
+        "delay_minutes": 29
+      },
+      "arrival": {
+        "airport": "Newark Liberty International",
+        "iata": "EWR",
+        "terminal": "A",
+        "gate": "A14",
+        "scheduled": "2026-12-14T12:02:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": true,
+      "max_delay_minutes": 29,
+      "delay_category": "moderate"
+    },
+    {
+      "flight_iata": "KL5176",
+      "flight_icao": "KLM5176",
+      "airline_name": "KLM",
+      "airline_iata": "KL",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "E2",
+        "scheduled": "2026-12-14T08:30:00+00:00",
+        "estimated": "2026-12-14T08:30:00+00:00",
+        "actual": "2026-12-14T08:42:00+00:00",
+        "delay_minutes": 12
+      },
+      "arrival": {
+        "airport": "Canc\u00fan International",
+        "iata": "CUN",
+        "terminal": "3",
+        "gate": "33",
+        "scheduled": "2026-12-14T11:13:00+00:00",
+        "estimated": "2026-12-14T11:17:00+00:00",
+        "actual": null,
+        "delay_minutes": 4
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 12,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "AM5090",
+      "flight_icao": "AMX5090",
+      "airline_name": "Aeromexico",
+      "airline_iata": "AM",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "E2",
+        "scheduled": "2026-12-14T08:30:00+00:00",
+        "estimated": "2026-12-14T08:30:00+00:00",
+        "actual": "2026-12-14T08:42:00+00:00",
+        "delay_minutes": 12
+      },
+      "arrival": {
+        "airport": "Canc\u00fan International",
+        "iata": "CUN",
+        "terminal": "3",
+        "gate": "33",
+        "scheduled": "2026-12-14T11:13:00+00:00",
+        "estimated": "2026-12-14T11:17:00+00:00",
+        "actual": null,
+        "delay_minutes": 4
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 12,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "WS6450",
+      "flight_icao": "WJA6450",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "B3",
+        "scheduled": "2026-12-14T09:40:00+00:00",
+        "estimated": "2026-12-14T09:40:00+00:00",
+        "actual": "2026-12-14T09:42:00+00:00",
+        "delay_minutes": 2
+      },
+      "arrival": {
+        "airport": "Albemarle",
+        "iata": "CHO",
+        "terminal": "M",
+        "gate": "3",
+        "scheduled": "2026-12-14T11:12:00+00:00",
+        "estimated": "2026-12-14T10:44:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 2,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "LA6568",
+      "flight_icao": "LAN6568",
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "B3",
+        "scheduled": "2026-12-14T09:40:00+00:00",
+        "estimated": "2026-12-14T09:40:00+00:00",
+        "actual": "2026-12-14T09:42:00+00:00",
+        "delay_minutes": 2
+      },
+      "arrival": {
+        "airport": "Albemarle",
+        "iata": "CHO",
+        "terminal": "M",
+        "gate": "3",
+        "scheduled": "2026-12-14T11:12:00+00:00",
+        "estimated": "2026-12-14T10:44:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 2,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "KE5312",
+      "flight_icao": "KAL5312",
+      "airline_name": "Korean Air",
+      "airline_iata": "KE",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "S",
+        "gate": "B3",
+        "scheduled": "2026-12-14T09:40:00+00:00",
+        "estimated": "2026-12-14T09:40:00+00:00",
+        "actual": "2026-12-14T09:42:00+00:00",
+        "delay_minutes": 2
+      },
+      "arrival": {
+        "airport": "Albemarle",
+        "iata": "CHO",
+        "terminal": "M",
+        "gate": "3",
+        "scheduled": "2026-12-14T11:12:00+00:00",
+        "estimated": "2026-12-14T10:44:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 2,
+      "delay_category": "minor"
+    },
+    {
+      "flight_iata": "WS1361",
+      "flight_icao": "WJA1361",
+      "airline_name": "WestJet",
+      "airline_iata": "WS",
+      "status": "active",
+      "departure": {
+        "airport": "Hartsfield-jackson Atlanta International",
+        "iata": "ATL",
+        "terminal": "I",
+        "gate": "C41",
+        "scheduled": "2026-12-14T11:10:00+00:00",
+        "estimated": "2026-12-14T11:10:00+00:00",
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "arrival": {
+        "airport": "Winnipeg",
+        "iata": "YWG",
+        "terminal": "MA",
+        "gate": "5",
+        "scheduled": "2026-12-14T14:40:00+00:00",
+        "estimated": null,
+        "actual": null,
+        "delay_minutes": 0
+      },
+      "aircraft_icao": null,
+      "is_delayed": false,
+      "max_delay_minutes": 0,
+      "delay_category": "on_time"
+    }
+  ],
+  "summary": {
+    "date": "2026-12-14",
+    "collected_at": "2026-12-14T15:29:17.141870Z",
+    "totals": {
+      "flights": 99,
+      "delayed": 49,
+      "cancelled": 0,
+      "on_time": 50,
+      "delay_rate_pct": 49.5,
+      "avg_delay_minutes": 40.1
+    },
+    "delay_categories": {
+      "on_time": 6,
+      "minor": 44,
+      "moderate": 35,
+      "significant": 14,
+      "severe": 0
+    },
+    "by_airport": {
+      "ATL": {
+        "total": 99,
+        "delayed": 49,
+        "total_delay_minutes": 1963,
+        "delay_rate_pct": 49.5,
+        "avg_delay_minutes": 40.1
+      }
+    },
+    "by_airline": {
+      "Korean Air": {
+        "total": 9,
+        "delayed": 2,
+        "total_delay_minutes": 115,
+        "delay_rate_pct": 22.2,
+        "avg_delay_minutes": 57.5
+      },
+      "WestJet": {
+        "total": 24,
+        "delayed": 8,
+        "total_delay_minutes": 332,
+        "delay_rate_pct": 33.3,
+        "avg_delay_minutes": 41.5
+      },
+      "LATAM Airlines": {
+        "total": 34,
+        "delayed": 17,
+        "total_delay_minutes": 586,
+        "delay_rate_pct": 50.0,
+        "avg_delay_minutes": 34.5
+      },
+      "Aeromexico": {
+        "total": 6,
+        "delayed": 2,
+        "total_delay_minutes": 122,
+        "delay_rate_pct": 33.3,
+        "avg_delay_minutes": 61.0
+      },
+      "Virgin Atlantic": {
+        "total": 3,
+        "delayed": 2,
+        "total_delay_minutes": 127,
+        "delay_rate_pct": 66.7,
+        "avg_delay_minutes": 63.5
+      },
+      "NetJets": {
+        "total": 1,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      },
+      "KLM": {
+        "total": 8,
+        "delayed": 6,
+        "total_delay_minutes": 251,
+        "delay_rate_pct": 75.0,
+        "avg_delay_minutes": 41.8
+      },
+      "Vietnam Airlines": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 70,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 70.0
+      },
+      "Volaris": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 27,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 27.0
+      },
+      "Iberia": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 37,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 37.0
+      },
+      "Delta Air Lines": {
+        "total": 1,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      },
+      "Air Canada": {
+        "total": 3,
+        "delayed": 3,
+        "total_delay_minutes": 104,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 34.7
+      },
+      "Southwest Airlines": {
+        "total": 1,
+        "delayed": 0,
+        "total_delay_minutes": 0,
+        "delay_rate_pct": 0.0,
+        "avg_delay_minutes": 0.0
+      },
+      "American Airlines": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 34,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 34.0
+      },
+      "GOL": {
+        "total": 2,
+        "delayed": 2,
+        "total_delay_minutes": 71,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 35.5
+      },
+      "United Airlines": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 33,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 33.0
+      },
+      "British Airways": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 37,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 37.0
+      },
+      "Copa Airlines": {
+        "total": 1,
+        "delayed": 1,
+        "total_delay_minutes": 17,
+        "delay_rate_pct": 100.0,
+        "avg_delay_minutes": 17.0
+      }
+    }
+  }
+}
